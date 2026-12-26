@@ -45,3 +45,7 @@ HTMLをブラウザで直接開いて確認できます。ビルド・外部ラ�
 2026年10月24日に、Classicのcommit `91e29d385f8cadd69e2384357c297567a45cb518` と `docs/setup/245_classic_crashlytics.md` を確認し、iOS / Android配布版のFirebase Crashlyticsによる自動収集を反映しました。テニスのオトモと同じ方針で、利用目的、送信内容、収集切替設定の有無、保持・削除の説明を記載しています。
 
 2026年11月2日、2026年10月28日のアプリリリースに合わせて施行日を記載し、Classicのプライバシーポリシーの準備中表記を削除しました。今後の更新では、配布対象のClassicの実装・利用サービス、対応環境との整合を確認してください。公開URLの動作確認は未完了です。ストアURLは掲載していません。
+
+2026年12月26日、Classicのcommit `6b89e7b09284da87013b94dcb09dde1ab517146c` と同commitの `docs/release/010_google_play_preparation.md` を照合し、Android版の動画の視聴済み・解放状態の端末内保存、Firebase Installations・Firebase Sessionsの診断情報とHTTPS通信の説明を追加する案を準備しました。[Firebase Android SDKのデータ開示資料](https://firebase.google.com/docs/android/play-data-disclosure)は最新版向けのため、採用済みSessions 4.0.0の調査結果と合わせて確認しています。施行日、既存の問い合わせ窓口と保持・削除方針は変更していません。改定日は公開時に確定します。
+
+同日、[Classicの公開プライバシーポリシー](https://s-satoshi0522.github.io/otomo-apps-site/otomo-games-classic/privacy.html)はHTTPSでHTTP 200を返しました。ただし、取得した公開HTMLには「公開準備中」の表記が残り、`main` の施行日・公開に関する表記と一致していませんでした。公開元設定とデプロイ結果の確認、改定日の確定、公開後の本文・CSS・履歴・問い合わせリンクの再確認が必要です。この取得結果だけで公開確認の完了とは扱いません。
